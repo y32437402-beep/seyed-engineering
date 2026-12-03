@@ -1,0 +1,11 @@
+.app
+{
+  overflow:hidden;
+  position:relative;
+  isolation:isolate
+}
+.app main
+{
+  position:relative;
+  z-index:2
+}

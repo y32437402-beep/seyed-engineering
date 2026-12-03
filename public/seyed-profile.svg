@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640" fill="none">
+  <defs>
+    <linearGradient id="water" x1="151" y1="76" x2="359" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B9F0F0"/>
+      <stop offset="0.28" stop-color="#58C9D2"/>
+      <stop offset="0.68" stop-color="#168DAA"/>
+      <stop offset="1" stop-color="#07516F"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="164" y1="131" x2="252" y2="292" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#D8FFFF" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="word" x1="105" y1="494" x2="407" y2="551" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#123D55"/>
+      <stop offset=".5" stop-color="#087D96"/>
+      <stop offset="1" stop-color="#123D55"/>
+    </linearGradient>
+    <filter id="shadow" x="80" y="45" width="352" height="407" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <!-- Soft grounded shadow -->
+  <ellipse cx="256" cy="411" rx="108" ry="17" fill="#0B6078" opacity=".13" filter="url(#shadow)"/>
+
+  <!-- Water drop -->
+  <path d="M256 66C226 118 133 218 133 303C133 376.5 188.8 432 256 432C323.2 432 379 376.5 379 303C379 218 286 118 256 66Z"
+        fill="url(#water)"/>
+  <path d="M256 66C226 118 133 218 133 303C133 376.5 188.8 432 256 432C323.2 432 379 376.5 379 303C379 218 286 118 256 66Z"
+        stroke="#E6FFFF" stroke-opacity=".7" stroke-width="3"/>
+
+  <!-- Natural highlight -->
+  <path d="M241 112C207 160 163 226 163 286C163 326 181 354 207 369"
+        stroke="url(#shine)" stroke-width="15" stroke-linecap="round" opacity=".78"/>
+  <path d="M190 300C205 316 228 326 256 326C286 326 310 315 326 297"
+        stroke="#D8FFFF" stroke-opacity=".72" stroke-width="7" stroke-linecap="round"/>
+  <path d="M205 344C222 356 239 361 256 361C274 361 291 356 307 344"
+        stroke="#D8FFFF" stroke-opacity=".32" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Small crisp specular point -->
+  <ellipse cx="198" cy="205" rx="7" ry="15" transform="rotate(28 198 205)" fill="white" opacity=".56"/>
+
+  <!-- Wordmark -->
+  <text x="256" y="535" text-anchor="middle"
+        font-family="Montserrat, Avenir Next, Arial, sans-serif"
+        font-size="57" font-weight="700" letter-spacing="10"
+        fill="url(#word)">SEYED</text>
+  <path d="M178 565H334" stroke="#2C9EAD" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+</svg>

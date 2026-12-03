@@ -1,0 +1,163 @@
+.header
+{
+  position:fixed;
+  z-index:50;
+  top:17px;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(1180px,92%);
+  height:74px;
+  padding:0 23px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  color:white;
+  border:1px solid #ffffff40;
+  border-radius:21px;
+  background:rgba(7,27,45,.16);
+  -webkit-backdrop-filter:blur(24px) saturate(165%);
+  backdrop-filter:blur(24px) saturate(165%);
+  transition:.3s
+}
+.header.scrolled
+{
+  top:9px;
+  height:65px;
+  background:rgba(6,26,43,.22);
+  -webkit-backdrop-filter:blur(28px) saturate(175%);
+  backdrop-filter:blur(28px) saturate(175%);
+  border-color:#ffffff55;
+  box-shadow:0 12px 35px #061a2d22
+}
+.brand
+{
+  display:flex;
+  align-items:center;
+  gap:10px
+}
+.brand i
+{
+  width:41px;
+  height:41px;
+  border:1px solid #75d0ff70;
+  border-radius:13px;
+  display:grid;
+  place-items:center;
+  color:#6ccfff
+}
+.brand b,.brand small
+{
+  display:block
+}
+.brand b
+{
+  font-size:14px
+}
+.brand small
+{
+  font-size:9px;
+  color:#d5e7f2;
+  margin-top:3px
+}
+.nav
+{
+  display:flex;
+  gap:30px
+}
+.nav a
+{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:12px
+}
+.nav svg,.head-call svg
+{
+  width:15px
+}
+.nav a:hover
+{
+  color:#70d0ff
+}
+.head-call
+{
+  display:flex;
+  gap:9px;
+  align-items:center;
+  padding:12px 17px;
+  background:#fff;
+  color:#09253a;
+  border-radius:30px;
+  font-size:11px;
+  font-weight:800
+}
+.menu
+{
+  display:none;
+  background:none;
+  color:#fff;
+  border:0
+}
+@media(max-width:680px)
+{
+  .header
+  {
+    top:9px;
+    height:64px;
+    width:94%;
+    padding:0 12px
+  }
+  .brand i
+  {
+    width:35px;
+    height:35px
+  }
+  .brand b
+  {
+    font-size:12px
+  }
+  .brand small
+  {
+    font-size:8px
+  }
+  .head-call
+  {
+    margin-right:auto;
+    margin-left:9px;
+    padding:9px 11px;
+    font-size:9px
+  }
+  .menu
+  {
+    display:block
+  }
+  .nav
+  {
+    display:none;
+    position:absolute;
+    top:70px;
+    right:0;
+    left:0;
+    padding:14px;
+    background:rgba(6,26,43,.38);
+    -webkit-backdrop-filter:blur(28px) saturate(170%);
+    backdrop-filter:blur(28px) saturate(170%);
+    border:1px solid #ffffff38;
+    border-radius:15px;
+    flex-direction:column;
+    gap:0
+  }
+  .nav.open
+  {
+    display:flex
+  }
+  .nav a
+  {
+    padding:13px 5px;
+    border-bottom:1px solid #ffffff18
+  }
+  .nav a:last-child
+  {
+    border:0
+  }
+}

@@ -1,0 +1,85 @@
+.projects
+{
+  padding-top: 100px;
+  padding-bottom: 105px;
+}
+.projects .section-head
+{
+  margin-bottom: 28px;
+}
+.projects .section-head > p
+{
+  font-size: 10px;
+}
+.gallery
+{
+  display: grid;
+  grid-template-columns: minmax(0, 900px);
+  justify-content: center;
+  gap: 18px;
+}
+.gallery-card
+{
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #d9e2e9;
+}
+.gallery-card > .reveal
+{
+  height: 100%;
+}
+.gallery-card::after
+{
+  position: absolute;
+  inset: 35% 0 0;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(transparent, #061a2be0);
+}
+.gallery-label
+{
+  position: absolute;
+  z-index: 2;
+  right: 23px;
+  bottom: 22px;
+  left: 22px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  color: #fff;
+}
+.gallery-label small
+{
+  color: #b8e5ff;
+  font-size: 10px;
+}
+.gallery-label h3
+{
+  margin: 7px 0 0;
+  font-size: 15px;
+}
+.gallery-label > svg
+{
+  width: 37px;
+  height: 37px;
+  padding: 9px;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+}
+@media (max-width: 680px)
+{
+  .projects
+  {
+    padding: 70px 0;
+  }
+  .projects .section-head
+  {
+    display: block;
+  }
+  .gallery-card
+  {
+    height: 265px;
+  }
+}

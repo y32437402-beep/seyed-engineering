@@ -1,0 +1,8 @@
+{
+  "name": "عایق کاران و استخر سازان سید",
+  "short_name": "سید",
+  "description": "طراحی و اجرای استخر ذخیره آب کشاورزی و ژئوممبران",
+  "lang": "fa", "dir": "rtl", "start_url": "/", "display": "standalone",
+  "background_color": "#071b2d", "theme_color": "#071b2d",
+  "icons": [{"src":"/seyed-profile.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
