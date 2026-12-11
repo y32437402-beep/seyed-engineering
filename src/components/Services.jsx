@@ -25,12 +25,12 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="services">
+    <section className="services" id="services" aria-labelledby="services-title">
       <div className="wrap">
         <div className="section-head">
           <div>
             <small className="eyebrow">خدمات ما</small>
-            <h2>
+            <h2 id="services-title">
               راهکارهایی برای <em>ذخیره مطمئن آب</em>
             </h2>
           </div>
