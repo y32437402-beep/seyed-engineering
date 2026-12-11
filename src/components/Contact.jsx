@@ -25,17 +25,17 @@ export default function Contact() {
   }
 
   return (
-    <section className="contact" id="contact">
+    <section className="contact" id="contact" aria-labelledby="contact-heading">
       <div className="wrap contact-inner">
         <div>
           <small className="eyebrow light">ارتباط با ما</small>
-          <h2>
+          <h2 id="contact-heading">
             برای شروع پروژه‌تان
             <br />
             <em>تماس بگیرید.</em>
           </h2>
           <p>
-            برای مشاوره و بررسی نیاز پروژه، مستقیماً با مجموعه  سید در
+            برای مشاوره و بررسی نیاز پروژه، مستقیماً با مجموعه سید در
             ارتباط باشید.
           </p>
         </div>
@@ -63,7 +63,7 @@ export default function Contact() {
             </button>
             <i className="modal-icon"><Phone /></i>
             <small>تماس مستقیم</small>
-            <h3 id="contact-title">ارتباط با مجموعه سید </h3>
+            <h3 id="contact-title">ارتباط با مجموعه سید</h3>
             <b className="number" dir="ltr">{PHONE_NUMBER}</b>
             <a className="call-btn" href="tel:+989151535977">
               <Phone /> تماس با مجموعه
