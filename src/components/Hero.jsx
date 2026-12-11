@@ -8,9 +8,9 @@ import "./Hero.css";
  */
 function NameWave() {
   return (
-    <div className="name-wave">
-      <span>SEYED</span>
-      <span>SEYED</span>
+    <div className="name-wave" aria-label="SEYED">
+      <span aria-hidden="true">SEYED</span>
+      <span aria-hidden="true">SEYED</span>
     </div>
   );
 }
@@ -24,19 +24,20 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="hero" id="top">
+    <section className="hero" id="top" aria-label="معرفی عایق کاران و استخر سازان سید">
       <div className={`hero-img ${colorReady ? "color" : ""}`}>
         <img
           src="/images/hero-reservoir.webp"
-          alt="نمای هوایی استخر ذخیره آب کشاورزی با پوشش ژئوممبران در غروب"
+          alt="نمای هوایی استخر ذخیره آب کشاورزی با پوشش ژئوممبران"
           fetchPriority="high"
+          decoding="async"
         />
       </div>
       <div className="hero-shade" />
 
       <div className="hero-copy">
         <small className="kicker">اجرای تخصصی استخرهای ذخیره آب</small>
-        <h1>
+        <h1 aria-label="عایق کاران و استخر سازان سید؛ ساخت استخر کشاورزی و اجرای ژئوممبران">
           استخرسازان و
           <br />
           <em>عایق‌کاران </em>
@@ -53,7 +54,7 @@ export default function Hero() {
       <div className="hero-foot">
         راهکارهای مهندسی آب و زیرساخت کشاورزی
       </div>
-      <a className="scroll" href="#about" aria-label="درباره ما">
+      <a className="scroll" href="#about" aria-label="رفتن به بخش درباره ما">
         <ArrowDown />
       </a>
     </section>
