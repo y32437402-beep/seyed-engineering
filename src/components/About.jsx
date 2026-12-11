@@ -5,7 +5,7 @@ import "./About.css";
 
 export default function About() {
   return (
-    <section className="about wrap" id="about">
+    <section className="about wrap" id="about" aria-labelledby="about-title">
       <div className="about-photo">
         <RevealImage
           src="/images/agricultural-landscape.webp"
@@ -23,7 +23,7 @@ export default function About() {
 
       <div className="about-text">
         <small className="eyebrow">درباره مجموعه</small>
-        <h2>
+        <h2 id="about-title">
           مهندسی آب و
           <br />
           <em>زیرساخت‌های کشاورزی</em>
