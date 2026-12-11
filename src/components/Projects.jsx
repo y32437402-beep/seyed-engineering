@@ -5,11 +5,11 @@ import "./Projects.css";
 
 export default function Projects() {
   return (
-    <section className="projects wrap" id="projects">
+    <section className="projects wrap" id="projects" aria-labelledby="projects-title">
       <div className="section-head">
         <div>
           <small className="eyebrow">گالری تصاویر</small>
-          <h2>
+          <h2 id="projects-title">
             نگاهی به دنیای <em>پروژه‌های آبی</em>
           </h2>
         </div>
@@ -27,7 +27,7 @@ export default function Projects() {
               <small>ذخیره آب کشاورزی</small>
               <h3>استخر ذخیره آب با پوشش ژئوممبران</h3>
             </div>
-            <ArrowUpLeft />
+            <ArrowUpLeft aria-hidden="true" />
           </div>
         </article>
       </div>
